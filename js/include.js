@@ -9,3 +9,5 @@ function include(id,file) {
 include("Navbar","navbar.html");
 
 include("About","about.html");
+
+include("footer","footer.html");
